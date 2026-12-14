@@ -59,14 +59,9 @@ export default function RootLayout({
         <SpeedInsights />
         <Script
           src="https://routeiq.duckdns.org/widget/widget.js"
-          data-bot-id="319c673d-65dd-4726-9001-b5504aafe44e"
+          data-bot-id="7b1e46de-d6cc-4b2a-a860-15a2fc5453c9"
           strategy="afterInteractive"
         />
-        <script
-          src="https://routeiq.duckdns.org/widget/widget.js"
-          data-bot-id="7b1e46de-d6cc-4b2a-a860-15a2fc5453c9"
-          async
-        ></script>
       </body>
     </html>
   );
